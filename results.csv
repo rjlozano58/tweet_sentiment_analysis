@@ -1,0 +1,5 @@
+method,setting,candidate,accuracy,pos_precision,pos_recall,pos_f1,neg_precision,neg_recall,neg_f1,C
+tfidf_logreg,separate,obama,0.6282,0.6636,0.6545,0.6587,0.6256,0.6641,0.6440,1.0000
+tfidf_logreg,separate,romney,0.5976,0.5334,0.5907,0.5594,0.6996,0.6696,0.6838,1.0000
+tfidf_logreg,combined,obama,0.6124,0.6089,0.6796,0.6422,0.6392,0.5767,0.6058,1.0000
+tfidf_logreg,combined,romney,0.6179,0.5512,0.5164,0.5321,0.6869,0.7369,0.7110,1.0000
